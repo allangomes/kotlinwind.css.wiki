@@ -227,4 +227,69 @@ border                            // box-sizing: border-box;
 ```kotlin
 content                           // box-sizing: content-box;
 ```
+<br/>
 
+---
+
+<br/>
+
+# Flex
+
+### Flex
+```kotlin
+fill                              // flex: 1 1 0%;
+```
+```kotlin
+auto                              // flex: 1 1 auto;
+```
+```kotlin
+initial                           // flex: 0 1 auto;
+```
+```kotlin
+none                              // flex: none;
+```
+
+### Flex Direction
+```kotlin
+row                               // display: flex;  -- applied when direction is defined
+                                  // flex-direction: row;
+```
+```kotlin
+col                               // display: flex;  -- applied when direction is defined
+                                  // flex-direction: column;
+```
+```kotlin
+row_reverse                       // display: flex;  -- applied when direction is defined
+                                  // flex-direction: row-reverse;
+```
+```kotlin
+col_reverse                       // display: flex;  -- applied when direction is defined
+                                  // flex-direction: column-reverse;
+```
+
+### Flex Grow
+```kotlin
+grow                              // flex-grow: 1;
+```
+```kotlin
+grow_0                            // flex-grow: 0;
+```
+
+### Flex Shrink
+```kotlin
+shrink                            // flex-shrink: 1;
+```
+```kotlin
+shrink_0                          // flex-shrink: 0;
+```
+
+### Flex Wrap
+```kotlin
+wrap                              // flex-wrap: wrap;
+```
+```kotlin
+wrap_reverse                      // flex-wrap: wrap-reverse;
+```
+```kotlin
+nowrap                            // flex-wrap: nowrap;
+```
