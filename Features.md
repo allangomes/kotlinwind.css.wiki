@@ -293,3 +293,68 @@ wrap_reverse                      // flex-wrap: wrap-reverse;
 ```kotlin
 nowrap                            // flex-wrap: nowrap;
 ```
+
+### Align Items
+See in [Commons](#)
+
+### Gap
+See in [Commons](#)
+
+### Justify Content
+See in [Commons](#)
+
+### Order
+See in [Commons](#)
+
+<br/>
+
+---
+
+<br/>
+
+# Font
+
+### Font Family
+```kotlin
+sans                              // flex-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+```
+```kotlin
+serif                             // font-family: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+```
+```kotlin
+mono                              // font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+```
+
+
+### Font Family
+```kotlin
+sans                              // flex-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+```
+```kotlin
+serif                             // font-family: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+```
+```kotlin
+mono                              // font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+```
+
+### Font Size
+```kotlin
+size[SIZE]                        // font-size: 0.375 + ({SIZE} * 0.125) rem
+                                  // line-height: 0.375 + ({SIZE} * 0.125) rem
+```
+```kotlin
+size[XS]                          // font-size: 0.75rem;  line-height: 1rem;
+size[SM]                          // font-size: 0.875rem; line-height: 1.25rem;
+size[BASE]                        // font-size: 1rem;     line-height: 1.5rem;
+size[LG]                          // font-size: 1.125rem; line-height: 1.75rem;
+size[XL]                          // font-size: 1.25rem;  line-height: 1.75rem;
+size[XL2]                         // font-size: 1.5rem;   line-height: 2rem;
+size[XL3]                         // font-size: 1.875rem; line-height: 2.25rem;
+size[XL4]                         // font-size: 2.25rem;  line-height: 2.5rem;
+size[XL5]                         // font-size: 3rem;     line-height: 1;
+size[XL6]                         // font-size: 3.75rem;  line-height: 1;
+size[XL7]                         // font-size: 4.5rem;   line-height: 1;
+size[XL8]                         // font-size: 6rem;     line-height: 1;
+size[XL9]                         // font-size: 8rem;     line-height: 1;
+```
+
