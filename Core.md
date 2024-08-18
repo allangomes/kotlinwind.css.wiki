@@ -1,6 +1,8 @@
 
 # Colors
 
+### Tokens
+
 ```kotlin
 white
 ```
