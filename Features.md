@@ -199,3 +199,8 @@ bottom[SIZE]                      // border-bottom-width: {SIZE}px
 ```kotlin
 left[SIZE]                        // border-left-width: {SIZE}px
 ```
+
+### Example
+```
+kw.inline { border[XL].y[0].rounded[SM].gray[I300] }
+```
