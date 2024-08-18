@@ -1,3 +1,5 @@
+## Tokens
+
 ```kotlin
 white
 black
@@ -28,7 +30,7 @@ pink    [I50, I100, I200, I300, I400, I500, I600, I700, I800, I900, I950]
 rose    [I50, I100, I200, I300, I400, I500, I600, I700, I800, I900, I950]
 ```
 
-### Example
+## Example
 ```kotlin
 kw.inline { background.red[I500] } //background-color: #EF4444
 ```
