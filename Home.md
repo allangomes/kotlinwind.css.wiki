@@ -1,7 +1,7 @@
 
 
 ## Core
-  - [colors](https://github.com/allangomessl/kotlinwind-css/wiki/Colors)
+  - [Colors](https://github.com/allangomessl/kotlinwind-css/wiki/Colors)
 
 
 ## Features
