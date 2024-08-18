@@ -13,8 +13,6 @@ _see more in [colors]()_
 ### Background Image
 ```kotlin
 image[IMAGE_URL]                  // background-image: url('IMAGE_URL')
-```
-```kotlin
 image_none                        // background-image: none
 ```
 
@@ -22,11 +20,7 @@ image_none                        // background-image: none
 
 ```kotlin
 origin_border                     // background-origin: border-box
-```
-```kotlin
 origin_padding                    // background-origin: padding-box
-```
-```kotlin
 origin_content                    // background-origin: content-box
 ```
 
@@ -34,29 +28,13 @@ origin_content                    // background-origin: content-box
 
 ```kotlin
 bottom                            // background-position: bottom;
-```
-```kotlin
 center                            // background-position: center;
-```
-```kotlin
 left                              // background-position: left;
-```
-```kotlin
 left_bottom                       // background-position: left bottom;
-```
-```kotlin
 left_top                          // background-position: left top;
-```
-```kotlin
 right                             // background-position: right;
-```
-```kotlin
 right_bottom                      // background-position: right bottom;
-```
-```kotlin
 right_top                         // background-position: right top;
-```
-```kotlin
 top                               // background-position: top;
 ```
 
@@ -64,20 +42,10 @@ top                               // background-position: top;
 
 ```kotlin
 repeat                            // background-repeat: repeat;
-```
-```kotlin
 no_repeat                         // background-repeat: no-repeat;
-```
-```kotlin
 repeat_x                          // background-repeat: repeat-x;
-```
-```kotlin
 repeat_y                          // background-repeat: repeat-y;
-```
-```kotlin
 repeat_round                      // background-repeat: round;
-```
-```kotlin
 repeat_space                      // background-repeat: space;
 ```
 
@@ -85,11 +53,7 @@ repeat_space                      // background-repeat: space;
 
 ```kotlin
 auto                              // background-size: auto;
-```
-```kotlin
 cover                             // background-size: cover;
-```
-```kotlin
 contain                           // background-size: contain;
 ```
 
@@ -183,20 +147,12 @@ y[SIZE]                           // border-top-width: {SIZE}px
 ```
 ```kotlin
 start[SIZE]                       // border-inline-start-width: {SIZE}px
-```
-```kotlin
 end[SIZE]                         // border-inline-end-width: {SIZE}px
 ```
 ```kotlin
 top[SIZE]                         // border-top-width: {SIZE}px
-```
-```kotlin
 right[SIZE]                       // border-right-width: {SIZE}px
-```
-```kotlin
 bottom[SIZE]                      // border-bottom-width: {SIZE}px
-```
-```kotlin
 left[SIZE]                        // border-left-width: {SIZE}px
 ```
 
@@ -238,14 +194,8 @@ content                           // box-sizing: content-box;
 ### Flex
 ```kotlin
 fill                              // flex: 1 1 0%;
-```
-```kotlin
 auto                              // flex: 1 1 auto;
-```
-```kotlin
 initial                           // flex: 0 1 auto;
-```
-```kotlin
 none                              // flex: none;
 ```
 
@@ -270,27 +220,19 @@ col_reverse                       // display: flex;  -- applied when direction i
 ### Flex Grow
 ```kotlin
 grow                              // flex-grow: 1;
-```
-```kotlin
 grow_0                            // flex-grow: 0;
 ```
 
 ### Flex Shrink
 ```kotlin
 shrink                            // flex-shrink: 1;
-```
-```kotlin
 shrink_0                          // flex-shrink: 0;
 ```
 
 ### Flex Wrap
 ```kotlin
 wrap                              // flex-wrap: wrap;
-```
-```kotlin
 wrap_reverse                      // flex-wrap: wrap-reverse;
-```
-```kotlin
 nowrap                            // flex-wrap: nowrap;
 ```
 
@@ -326,17 +268,6 @@ mono                              // font-family: ui-monospace, SFMono-Regular, 
 ```
 
 
-### Font Family
-```kotlin
-sans                              // flex-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
-```
-```kotlin
-serif                             // font-family: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
-```
-```kotlin
-mono                              // font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
-```
-
 ### Font Size
 ```kotlin
 size[SIZE]                        // font-size: 0.375 + ({SIZE} * 0.125) rem
@@ -361,36 +292,59 @@ size[XL9]                         // font-size: 8rem;     line-height: 1;
 ### Font Style
 ```kotlin
 italic                            // font-style: italic;
-```
-```kotlin
 non_italic                        // font-style: normal;
 ```
 
 ### Font Variant Numeric
 ```kotlin
 numeric_normal                    // font-variant-numeric: normal;
-```
-```kotlin
 numeric_ordinal                   // font-variant-numeric: ordinal;
-```
-```kotlin
 numeric_slashed                   // font-variant-numeric: slashed-zero;
-```
-```kotlin
 numeric_lining                    // font-variant-numeric: lining-nums;
-```
-```kotlin
 numeric_oldstyle                  // font-variant-numeric: oldstyle-nums;
-```
-```kotlin
 numeric_proportional              // font-variant-numeric: proportional-nums;
-```
-```kotlin
 numeric_tabular                   // font-variant-numeric: tabular-num;
-```
-```kotlin
+numeric_diagonal_fractions        // font-variant-numeric: diagonal-fractions;
 numeric_diagonal_fractions        // font-variant-numeric: diagonal-fractions;
 ```
+
+### Font Weight
 ```kotlin
-numeric_diagonal_fractions        // font-variant-numeric: diagonal-fractions;
+thin                              // font-weight: 100;
+normal                            // font-weight: 400;
+bold                              // font-weight: 700;
+weight_100                        // font-weight: 100;
+weight_200                        // font-weight: 200;
+weight_300                        // font-weight: 300;
+weight_400                        // font-weight: 400;
+weight_500                        // font-weight: 500;
+weight_600                        // font-weight: 600;
+weight_700                        // font-weight: 700;
+weight_800                        // font-weight: 800;
+weight_900                        // font-weight: 900;
+```
+
+
+### Margin
+
+```kotlin
+[SIZE]                            // margin: {SIZE}px
+```
+```kotlin
+x[SIZE]                           // margin-left: {SIZE}px
+                                  // margin-right: {SIZE}px
+```
+```kotlin
+y[SIZE]                           // margin-top: {SIZE}px
+                                  // margin-bottom: {SIZE}px
+```
+```kotlin
+start[SIZE]                       // margin-inline-start: {SIZE}px
+end[SIZE]                         // margin-inline-end: {SIZE}px
+```
+```kotlin
+top[SIZE]                         // margin-top: {SIZE}px
+right[SIZE]                       // margin-right: {SIZE}px
+bottom[SIZE]                      // margin-bottom: {SIZE}px
+left[SIZE]                        // margin-left: {SIZE}px
 ```
