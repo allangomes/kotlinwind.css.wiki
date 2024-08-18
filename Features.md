@@ -358,3 +358,39 @@ size[XL8]                         // font-size: 6rem;     line-height: 1;
 size[XL9]                         // font-size: 8rem;     line-height: 1;
 ```
 
+### Font Style
+```kotlin
+italic                            // font-style: italic;
+```
+```kotlin
+non_italic                        // font-style: normal;
+```
+
+### Font Variant Numeric
+```kotlin
+numeric_normal                    // font-variant-numeric: normal;
+```
+```kotlin
+numeric_ordinal                   // font-variant-numeric: ordinal;
+```
+```kotlin
+numeric_slashed                   // font-variant-numeric: slashed-zero;
+```
+```kotlin
+numeric_lining                    // font-variant-numeric: lining-nums;
+```
+```kotlin
+numeric_oldstyle                  // font-variant-numeric: oldstyle-nums;
+```
+```kotlin
+numeric_proportional              // font-variant-numeric: proportional-nums;
+```
+```kotlin
+numeric_tabular                   // font-variant-numeric: tabular-num;
+```
+```kotlin
+numeric_diagonal_fractions        // font-variant-numeric: diagonal-fractions;
+```
+```kotlin
+numeric_diagonal_fractions        // font-variant-numeric: diagonal-fractions;
+```
