@@ -171,16 +171,12 @@ kw.inline { border[XL].y[0].rounded[SM].gray[I300] }
 ### Box Decoration Break
 ```kotlin
 decoration_clone                  // box-decoration-break: clone;
-```
-```kotlin
 decoration_slice                  // box-decoration-break: slice;
 ```
 
 ### Box Decoration
 ```kotlin
 border                            // box-sizing: border-box;
-```
-```kotlin
 content                           // box-sizing: content-box;
 ```
 <br/>
