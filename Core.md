@@ -87,7 +87,7 @@ rose    [I50, I100, I200, I300, I400, I500, I600, I700, I800, I900, I950]
 
 ### Examples
 ```kotlin
-kw.inline { background.red[I500] } //background-color: #EF4444
-kw.inline { background.black } //background-color: #000
-kw.inline { background.color_inherit } //background-color: inherit
+kw.inline { background.red[I500] }       //background-color: #EF4444
+kw.inline { text.black }                 //color: #000
+kw.inline { underline.color_inherit }    //text-decoration-color: inherit
 ```
